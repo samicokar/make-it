@@ -1,0 +1,11 @@
+{
+  "name": "makeit",
+  "displayName": "MakeIt",
+  "version": "0.0.1",
+  "description": "Lean, plain-English workflow for turning an idea into a working app or project with AI — explore, small slices, 1-round review, and safe shipping.",
+  "suggestedPrompts": [
+    "explore",
+    "resume",
+    "checkpoint"
+  ]
+}
