@@ -36,9 +36,12 @@ Follow [CORE.md](../../CORE.md) at every step.
 - Fix any confirmed blocker, re-run tests, and stop — no multi-round ping-pong.
 
 ## 5. Maker Eyes-Only Check
-- Tell the Maker in plain English what changed and what to look for.
-- **One step at a time:** If testing has dependent steps, give Step 1 and wait for the result before giving Step 2.
-- Never mark a visible feature **sealed/done** until the Maker tries it and confirms it works.
+Use this short 3-part handoff (no filenames, paths, or internal code names unless the Maker asks):
+- **What you'll see:** 2–3 plain-English bullets describing the visible change.
+- **Checks passed:** 1 short line (e.g., *"All automated tests, visual check, and fresh review passed."*).
+- **How to try it:** 1–2 simple steps for the Maker's own eyes. If steps depend on an earlier step's result, give **Step 1 only** and wait.
+
+Never mark a visible feature **sealed/done** until the Maker tries it and confirms it works.
 
 ## 6. Checkpoint (`checkpoint`)
 When the Maker confirms the slice works (or before ending a long chat):
