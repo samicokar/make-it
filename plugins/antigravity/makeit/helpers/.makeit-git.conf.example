@@ -1,0 +1,7 @@
+# Optional local-only config for makeit-checkpoint.sh
+# Copy to .makeit-git.conf in your project root (keep excluded via .git/info/exclude).
+
+PROJECT_NAME="My Project"
+DEFAULT_BRANCH="main"
+REMOTES="github gitlab"
+EXTRA_LOCAL_ONLY=""

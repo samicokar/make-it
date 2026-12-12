@@ -27,7 +27,7 @@ fi
 if [ -d "$TARGET/.git/info" ]; then
   EXCLUDE="$TARGET/.git/info/exclude"
   touch "$EXCLUDE"
-  for pattern in AGENTS.md CLAUDE.md .agents/ docs/anchor.md docs/vision.md docs/v1-contract.md docs/handoff.md docs/worklog.md docs/backlog.md docs/state.json scripts/codex_review.sh; do
+  for pattern in /AGENTS.md /CLAUDE.md .agents/ .makeit-git.conf docs/anchor.md docs/vision.md docs/v1-contract.md docs/handoff.md docs/worklog.md docs/backlog.md docs/state.json scripts/codex_review.sh; do
     if ! grep -qxF "$pattern" "$EXCLUDE"; then
       echo "$pattern" >> "$EXCLUDE"
     fi

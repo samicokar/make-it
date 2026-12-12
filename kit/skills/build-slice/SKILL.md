@@ -44,4 +44,5 @@ Follow [CORE.md](../../CORE.md) at every step.
 When the Maker confirms the slice works (or before ending a long chat):
 1. Update `docs/handoff.md` (keep it short, and refresh `## Context for Next Session` with any new environment quirks, Maker preferences, or non-code gotchas).
 2. Append one brief line to `docs/worklog.md`, update `docs/state.json` if a backend contract was sealed, and park any deferred ideas in `docs/backlog.md` with a reopen trigger.
-3. Clarify **local save vs. online push** (never push online without explicit approval), save/commit locally (**no version bump or release tag needed for everyday slices**), and report in 3–5 plain lines.
+3. Clarify **local save vs. online push** (never push online without explicit approval), save/commit locally (**no version bump or release tag needed for everyday slices**) — or, if the Maker prefers zero-token manual saves, hand them a 3–6 word commit label to run via their save script/button — and report in 3–5 plain lines.
+4. Remind the Maker to start a fresh chat (or compact) after a finished slice or messy debugging session so old logs and screenshots don't slow down future turns.

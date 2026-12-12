@@ -28,6 +28,7 @@
 - **Changes are proposals, not discoveries:** Any stack swap, dependency change, safety change, or feature removal must be proposed in plain English (what you gain, what you lose, how to undo it) and approved first.
 - **Sealed work:** Once the Maker confirms a slice works, treat its behind-the-scenes contracts as **sealed** (tracked in `docs/state.json`) while keeping the look/UI freely changeable. Unsealing requires Maker approval.
 - **Use tools, not brute force:** Prefer proven off-the-shelf tools, existing utilities in the user's environment, or a tiny reusable script over doing repetitive work by hand — and propose a cleaner tool before taking the heavy path.
+- **Keep context lean:** Chain related checks, use quiet flags, and trim noisy build/test logs to just errors or the last ~40 lines. Keep code files modular (roughly ~400–500 lines as a loose guideline, separating UI from core logic) and remind the Maker to start a fresh chat or compact after a finished slice. For visual/UI glitches, ask for one tightly cropped screenshot instead of long text descriptions.
 
 ## 5. Honest, Evidence-Only Work
 - **Look without touching:** When diagnosing a bug, auditing a project, or reviewing work, stay strictly **read-only**. Report findings before editing anything.

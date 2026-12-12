@@ -38,3 +38,9 @@ You never need to memorize special commands — normal English always works. The
 - **`resume`** — Pick up cleanly in a new chat without re-explaining everything.
 - **`checkpoint`** — Save progress and update your short handoff note before taking a break.
 - **`makeit: <what felt off>`** — Jot down anything about this process you'd like to improve later.
+
+---
+
+## How to Update MakeIt Later
+
+Because MakeIt's files (`CORE.md`, `START.md`, `skills/`) stay separate from your project's own notes (`docs/`) and code, updating to a newer MakeIt zip is safe: just replace the MakeIt files from the newer zip — none of your project's work is touched.
